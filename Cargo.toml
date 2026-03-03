@@ -1,0 +1,18 @@
+[package]
+name = "os_image_lens"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+readme = "README.md"
+description = "Dependency-free ELF64 kernel image inspector and load-plan builder for Rust OS development."
+repository = "https://github.com/alisio85/os_image_lens"
+documentation = "https://docs.rs/os_image_lens"
+keywords = ["os", "kernel", "no_std", "elf", "bootloader"]
+categories = ["development-tools", "no-std", "os"]
+
+[features]
+default = []
+std = []
+
+[dependencies]
+
